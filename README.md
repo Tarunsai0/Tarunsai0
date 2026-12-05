@@ -1,6 +1,9 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" />
+</p>
 Hi, I'm Tarun K 👋
 
-Aspiring AI/ML Engineer | Data Science Enthusiast | GenAI Explorer
+Aspiring AI/ML Engineer | Data Science Enthusiast
 
 🎓 B.E. Artificial Intelligence & Machine Learning
 🏫 Sir M. Visvesvaraya Institute of Technology, Bengaluru
